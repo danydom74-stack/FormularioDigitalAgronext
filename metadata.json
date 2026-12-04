@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Hexagonal | Cotizador y Diseñador de Empaques",
+  "description": "Formulario digital interactivo y cotizador en línea para envases, miel de abeja y diseño de etiquetas con conexión directa a WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
